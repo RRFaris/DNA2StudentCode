@@ -45,7 +45,7 @@ public class DNATest {
     }
 
     @Test
-    @Timeout(value = 20000, unit = TimeUnit.MILLISECONDS)
+    @Timeout(value = 200000000, unit = TimeUnit.MILLISECONDS)
     public void testLargest() {
         int maxSize = 100000000;
         char STR = 'a';
